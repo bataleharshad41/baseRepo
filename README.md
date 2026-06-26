@@ -72,7 +72,7 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 
 If you have any questions or concerns about this Privacy Policy, you can contact us at:
 
-[Enter your email or contact details]
+[bataleharshad41@gmail.com]
 
 ---
 
